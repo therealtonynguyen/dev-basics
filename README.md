@@ -1,4 +1,4 @@
-# Software Engineering Basics Cheat Sheet
+# Dev Basics
 
 A practical starter repo for learning the basics of software engineering without diving deep into coding first.
 
